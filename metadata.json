@@ -1,0 +1,5 @@
+{
+  "name": "Smart Routine Reminder",
+  "description": "A web-based application to help you create and manage daily and hourly routine reminders using browser notifications.",
+  "requestFramePermissions": []
+}
